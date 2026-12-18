@@ -1,0 +1,6 @@
+{
+  "name": "Blanket Run",
+  "description": "Every Blanket Counts. Every Delivery Matters. A winter blanket donation and delivery coordination platform connecting donors, collection centres, shelters, and volunteers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
